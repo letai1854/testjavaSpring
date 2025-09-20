@@ -1,0 +1,17 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /identity
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/identity_service
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+jwt:
+  signerkey: "m9IKp5ekdg0XdZQ9bm8uZoT/mx0S1Z6UyxXVPD3hT4ujmnMnNcGrCdY6zSaPfJmz"
